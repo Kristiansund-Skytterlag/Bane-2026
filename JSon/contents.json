@@ -1,0 +1,48 @@
+{
+"Events":[
+{
+"name":"200m",
+"data":{"Mesterskap Klasse 3-5":"Mesterskap Klasse 3-5","Mesterskap V55":"Mesterskap V55","Mesterskap Klasse 1":"Mesterskap Klasse 1","Mesterskap Klasse 2":"Mesterskap Klasse 2","Mesterskap Åpen klasse":"Mesterskap Åpen klasse","15 Skudd-1":"15 Skudd-1","15 Skudd-2":"15 Skudd-2","15 Skudd-3":"15 Skudd-3","15 Skudd-4":"15 Skudd-4","15 Skudd-5":"15 Skudd-5","15 Skudd-V55":"15 Skudd-V55","15 Skudd-KIK":"15 Skudd-KIK","15 Skudd-Å":"15 Skudd-Å","15 Skudd-HK416":"15 Skudd-HK416","Grunnlag-1":"Grunnlag-1","Grunnlag-2":"Grunnlag-2","Grunnlag-3":"Grunnlag-3","Grunnlag-4":"Grunnlag-4","Grunnlag-5":"Grunnlag-5","Grunnlag-V55":"Grunnlag-V55","Grunnlag-KIK":"Grunnlag-KIK","Grunnlag-Å":"Grunnlag-Å","Grunnlag-HK416":"Grunnlag-HK416","25 Skudd-1":"25 Skudd-1","25 Skudd-2":"25 Skudd-2","25 Skudd-3":"25 Skudd-3","25 Skudd-4":"25 Skudd-4","25 Skudd-5":"25 Skudd-5","25 Skudd-V55":"25 Skudd-V55","25 Skudd-KIK":"25 Skudd-KIK","25 Skudd-Å":"25 Skudd-Å","25 Skudd-HK416":"25 Skudd-HK416","35 Skudd-1":"35 Skudd-1","35 Skudd-2":"35 Skudd-2","35 Skudd-3":"35 Skudd-3","35 Skudd-4":"35 Skudd-4","35 Skudd-5":"35 Skudd-5","35 Skudd-V55":"35 Skudd-V55"}
+}
+,
+{
+"name":"100m",
+"data":{"Mesterskap Rekrutt":"Mesterskap Rekrutt","Mesterskap Eldre rekrutt":"Mesterskap Eldre rekrutt","Mesterskap Junior":"Mesterskap Junior","Mesterskap Eldre Junior":"Mesterskap Eldre Junior","Mesterskap V65":"Mesterskap V65","Mesterskap V75":"Mesterskap V75","25 Skudd-NU":"25 Skudd-NU","15 Skudd-R":"15 Skudd-R","15 Skudd-ER":"15 Skudd-ER","15 Skudd-J":"15 Skudd-J","15 Skudd-SK1":"15 Skudd-SK1","15 Skudd-SK2":"15 Skudd-SK2","15 Skudd-EJ":"15 Skudd-EJ","15 Skudd-V65":"15 Skudd-V65","15 Skudd-V75":"15 Skudd-V75","15 Skudd-JEG":"15 Skudd-JEG","10 Skudd-R":"10 Skudd-R","10 Skudd-ER":"10 Skudd-ER","10 Skudd-J":"10 Skudd-J","10 Skudd-SK1":"10 Skudd-SK1","10 Skudd-SK2":"10 Skudd-SK2","10 Skudd-EJ":"10 Skudd-EJ","10 Skudd-V65":"10 Skudd-V65","10 Skudd-V75":"10 Skudd-V75","10 Skudd-JEG":"10 Skudd-JEG","25 Skudd-R":"25 Skudd-R","25 Skudd-ER":"25 Skudd-ER","25 Skudd-J":"25 Skudd-J","25 Skudd-SK1":"25 Skudd-SK1","25 Skudd-SK2":"25 Skudd-SK2","25 Skudd-EJ":"25 Skudd-EJ","25 Skudd-V65":"25 Skudd-V65","25 Skudd-V75":"25 Skudd-V75","25 Skudd-JEG":"25 Skudd-JEG"}
+}
+,
+{
+"name":"Felthurtig",
+"data":{"Felthurtig":"Felthurtig","Tid-ER":"Tid-ER","Tid-J":"Tid-J","Tid-EJ":"Tid-EJ","Tid-V65":"Tid-V65","Tid-V75":"Tid-V75","Tid-1":"Tid-1","Tid-2":"Tid-2","Tid-3":"Tid-3","Tid-4":"Tid-4","Tid-5":"Tid-5","Tid-V55":"Tid-V55","Tid-KIK":"Tid-KIK"}
+}
+],
+
+"Relays":[
+{
+"name":"200m",
+"day":"Fredag 22/5",
+"data":{"1(17:00)":"1-Relay-1.json","2(17:45)":"1-Relay-2.json","4(19:15)":"1-Relay-4.json"}
+,
+"day":"Lørdag 23/5",
+"data":{"6(11:15)":"1-Relay-6.json","7(12:00)":"1-Relay-7.json","8(12:45)":"1-Relay-8.json","9(13:30)":"1-Relay-9.json","10(14:15)":"1-Relay-10.json"}
+
+},
+{
+"name":"100m",
+"day":"Fredag 22/5",
+"data":{"1(17:00)":"2-Relay-1.json","2(17:45)":"2-Relay-2.json","4(19:15)":"2-Relay-4.json"}
+,
+"day":"Lørdag 23/5",
+"data":{"5(10:30)":"2-Relay-5.json","6(11:15)":"2-Relay-6.json","7(12:00)":"2-Relay-7.json","8(12:45)":"2-Relay-8.json","9(13:30)":"2-Relay-9.json","10(14:15)":"2-Relay-10.json"}
+
+},
+{
+"name":"Felthurtig",
+"day":"Fredag 22/5",
+"data":{"1(17:00)":"3-Relay-1.json"}
+,
+"day":"Lørdag 23/5",
+"data":{"2(10:30)":"3-Relay-2.json"}
+
+},
+]
+}
